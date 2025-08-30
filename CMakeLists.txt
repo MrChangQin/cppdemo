@@ -13,8 +13,8 @@ add_definitions(-DDEBUG) # 自定义 DEBUG 宏
 #        [LANGUAGES <language-name>...])
 
 # 设置编译器标准
-set(CMAKE_CXX_STANDARD 17) # 设置 C++ 标准为 C++11
-# set(CMAKE_CXX_STANDARD 14) # 设置 C++ 标准为 C++14
+# set(CMAKE_CXX_STANDARD 11) # 设置 C++ 标准为 C++11
+set(CMAKE_CXX_STANDARD 14) # 设置 C++ 标准为 C++14
 # set(CMAKE_CXX_STANDARD 17) # 设置 C++ 标准为 C++17
 # set(CMAKE_CXX_STANDARD_REQUIRED ON) #强制使用以上标准
 
